@@ -1,7 +1,7 @@
 ## Developer Instructions
 
 Follow the instructions to run the app:
-1. Clone https://github.com/acharaakshit/COV-AID.git to your system.
+1. Clone https://github.com/shriharivish/COV-AID.git to your system.
 2. Open the project in Android Studio.
 3. Connect the project to a Firebase Database, details of which have been provided below.
 4. In Android Studio, go Build->Build APKS and Bundle to build the corressponding APK file.
